@@ -3,7 +3,7 @@ These are things for this thing.
 
   - parallax: true|false
 
-    <div data-parallax="true|false"></div>
+    `<div data-parallax="true|false"></div>`
 
   - img specs
   - layout: full|flex
